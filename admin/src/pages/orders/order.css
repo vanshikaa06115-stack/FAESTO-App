@@ -1,0 +1,38 @@
+.order-details {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    border: 1px solid tomato;
+    padding: 10px;
+    margin: 20px 0px;
+    font-size: 14px;
+    color: #505050;
+}
+
+.order-details img {
+    width: 40px;
+}
+
+.order-details select {
+    background-color: #ffe8e4;
+    border: 1px solid tomato;
+    width: max(10vw, 120px);
+    padding: 10px;
+    outline: none;
+}
+
+
+
+@media (max-width:1000px) {
+    .order-details {
+        grid-template-columns: 1fr 1fr;
+        /* row-gap: 5px; */
+        font-size: 12px;
+    }
+
+
+    .order-details select {
+        font-size: 10px;
+    }
+}

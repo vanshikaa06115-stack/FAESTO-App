@@ -1,0 +1,9 @@
+import express from 'express'
+import { loginuser, registeruser } from '../cntrolers/usecontroler.js'
+
+const userrouter = express.Router()
+
+userrouter.post('/register', registeruser)
+userrouter.post('/login', loginuser)
+
+export default userrouter;
